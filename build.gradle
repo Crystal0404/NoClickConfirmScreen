@@ -16,6 +16,13 @@ dependencies {
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"	
 }
 
+loom {
+	accessWidenerPath.set(file('src/main/resources/noclickconfirmscreen.classtweaker'))
+	runConfigs.configureEach {
+		vmArgs('-Dmixin.debug.export=true')
+	}
+}
+
 processResources {
 	def version = project.version
 	inputs.property "version", version

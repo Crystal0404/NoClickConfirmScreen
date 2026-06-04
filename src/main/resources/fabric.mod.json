@@ -3,28 +3,33 @@
 	"id": "noclickconfirmscreen",
 	"version": "${version}",
 	"name": "NoClickConfirmScreen",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "When executing a click event, do not display a confirmation screen",
 	"authors": [
-		"Me!"
+		{
+			"name": "Crystal0404",
+			"contact": {
+				"homepage": "https://github.com/Crystal0404"
+			}
+		}
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/Crystal0404/NoClickConfirmScreen"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/noclickconfirmscreen/icon.png",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
-		"main": [
+		"client": [
 			"com.github.crystal0404.mods.nccs.NoClickConfirmScreen"
 		]
 	},
 	"mixins": [
 		"noclickconfirmscreen.mixins.json"
 	],
+	"accessWidener": "noclickconfirmscreen.classtweaker",
 	"depends": {
 		"fabricloader": ">=0.19.3",
-		"minecraft": ">=26.x",
+		"minecraft": ">=26.1",
 		"java": ">=25"
 	}
 }
